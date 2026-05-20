@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog — School Library</title>
+    <link rel="icon" href="images/Kibera%20Sec%20Sch%20Logo.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <img src="images/logo.png" alt="School Library Logo" onerror="this.style.display='none'">
+            <h1>School Library</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="../School%20website/index.html" target="_blank" rel="noopener noreferrer">Kibera Secondary School</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h2>Catalog</h2>
+        <div class="catalog-hero">
+            <img src="images/Library2.jpg" alt="Library shelves and catalog resources">
+            <p>Search our collection of books, journals, and learning resources.</p>
+        </div>
+        <div id="catalog-app">
+            <div class="catalog-controls">
+                <input id="search" class="search-input" placeholder="Search by title, author, or keyword">
+                <select id="category">
+                    <option value="all">All Categories</option>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Non-fiction">Non-fiction</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                </select>
+                <button id="search-button" class="btn" type="button">Search</button>
+            </div>
+            <div id="books-grid" class="books-grid"></div>
+        </div>
+
+        <div id="modal" class="modal">
+            <div id="modal-content" class="modal-content"></div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Kibera Secondary School Library. All rights reserved.</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
